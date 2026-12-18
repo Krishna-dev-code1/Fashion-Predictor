@@ -1,6 +1,6 @@
 # Fashion Prediction Technology: MVP
 
-Team: Gaurav Chandra Mittal, Hari Krishna Tiwari · Guide: Dr. D.P. Sharma
+Team: Hari Krishna Tiwari, Gaurav Chandra Mittal, · Guide: Dr. D.P. Sharma
 
 A local web app that runs all four layers end to end on real data. It:
 1. **tags** an outfit photo;
